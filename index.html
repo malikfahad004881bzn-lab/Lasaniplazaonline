@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="description" content="Lasani Plaza Online — shop useful finds across fashion, beauty, home, kitchen, toys and footwear. One store, every category." />
+  <title>Lasani Plaza Online — Everything Under Rs 699</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="announcement-bar">
+    <p>WELCOME TO LASANI PLAZA ONLINE <span>•</span> EVERYDAY FINDS AT RS 699</p>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="header-main page-width">
+      <div class="header-left">
+        <button class="header-action" id="loginButton" aria-label="Login or sign up">
+          <span class="icon-wrap" id="loginIcon"></span>
+          <span class="action-label">Login</span>
+        </button>
+        <button class="header-action cart-action" id="cartButton" aria-label="Open shopping cart">
+          <span class="icon-wrap" id="cartIcon"></span>
+          <span class="action-label">Cart</span>
+          <span class="count-badge" id="cartCount">0</span>
+        </button>
+      </div>
+
+      <a class="brand" href="#top" aria-label="Lasani Plaza Online home">
+        <span class="brand-mark">LP</span>
+        <span class="brand-copy">
+          <strong>LASANI <span>PLAZA</span></strong>
+          <small>ONLINE SHOPPING</small>
+        </span>
+      </a>
+
+      <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="search-row page-width">
+      <form class="search-form" id="searchForm" role="search">
+        <span class="search-icon" id="searchIcon"></span>
+        <input id="searchInput" type="search" placeholder="Search for products, categories..." autocomplete="off" aria-label="Search products" />
+        <button type="submit">Search</button>
+      </form>
+    </div>
+
+    <nav class="category-nav page-width" aria-label="Shop categories" id="categoryNav">
+      <button class="category-link active" data-category="All">All Products</button>
+      <button class="category-link" data-category="Beauty">Beauty</button>
+      <button class="category-link" data-category="Fashion">Fashion</button>
+      <button class="category-link" data-category="Jewellery">Jewellery</button>
+      <button class="category-link" data-category="Kitchen">Kitchen</button>
+      <button class="category-link" data-category="Home">Home</button>
+      <button class="category-link" data-category="Toys">Toys</button>
+      <button class="category-link" data-category="Footwear">Footwear</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero page-width">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> ONE STORE, EVERY CATEGORY</p>
+        <h1>Good finds.<br /><em>Great prices.</em></h1>
+        <p class="hero-description">Everyday essentials and little favourites, all gathered in one place. Discover something useful for every corner of your life.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#products">Shop the collection <span aria-hidden="true">→</span></a>
+          <span class="hero-price-note">Featured finds <strong>Rs 699</strong></span>
+        </div>
+      </div>
+      <div class="hero-picture" role="img" aria-label="A selection of shopping and lifestyle products">
+        <div class="hero-photo-main"></div>
+        <div class="hero-stamp"><span>EVERYDAY</span><strong>699</strong><small>RUPEES ONLY</small></div>
+        <div class="hero-photo-caption"><strong>Little things.</strong><br />Lovely discoveries.</div>
+      </div>
+    </section>
+
+    <section class="trust-strip page-width" aria-label="Store benefits">
+      <div class="trust-item"><span class="trust-icon" id="deliveryIcon"></span><span><strong>Nationwide delivery</strong><small>Across Pakistan</small></span></div>
+      <div class="trust-item"><span class="trust-icon" id="priceIcon"></span><span><strong>Easy-on-pocket finds</strong><small>Clear, simple pricing</small></span></div>
+      <div class="trust-item"><span class="trust-icon" id="supportIcon"></span><span><strong>Customer care</strong><small>We're here to help</small></span></div>
+    </section>
+
+    <section class="category-section page-width" id="categories">
+      <div class="section-heading">
+        <div><p class="eyebrow">TAKE A LOOK AROUND</p><h2>Shop by category</h2></div>
+        <button class="text-link" id="viewAllCategories">View all <span>→</span></button>
+      </div>
+      <div class="category-grid">
+        <button class="category-card category-beauty" data-category="Beauty"><span class="category-art">✿</span><strong>Beauty</strong><small>Everyday care</small></button>
+        <button class="category-card category-fashion" data-category="Fashion"><span class="category-art">✳</span><strong>Fashion</strong><small>Style essentials</small></button>
+        <button class="category-card category-jewellery" data-category="Jewellery"><span class="category-art">◇</span><strong>Jewellery</strong><small>Little details</small></button>
+        <button class="category-card category-kitchen" data-category="Kitchen"><span class="category-art">⌂</span><strong>Kitchen</strong><small>Made for home</small></button>
+        <button class="category-card category-home" data-category="Home"><span class="category-art">▦</span><strong>Home</strong><small>Daily essentials</small></button>
+        <button class="category-card category-toys" data-category="Toys"><span class="category-art">☆</span><strong>Toys</strong><small>Fun little finds</small></button>
+        <button class="category-card category-footwear" data-category="Footwear"><span class="category-art">⌁</span><strong>Footwear</strong><small>Step out easy</small></button>
+      </div>
+    </section>
+
+    <section class="products-section page-width" id="products">
+      <div class="section-heading product-heading">
+        <div><p class="eyebrow">THE LATEST FINDS</p><h2 id="productHeading">Popular right now</h2><p class="section-subtitle" id="productSubheading">A few favourites to get you started.</p></div>
+        <label class="sort-control">Sort by
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="name">Name: A to Z</option>
+            <option value="price-low">Price: Low to high</option>
+            <option value="price-high">Price: High to low</option>
+          </select>
+        </label>
+      </div>
+      <div class="active-filters" id="activeFilters" hidden>
+        <span id="filterSummary"></span><button id="clearFilters">Clear filters ×</button>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <span>⌕</span><h3>No products found</h3><p>Try another search or browse all categories.</p><button class="primary-button" id="emptyReset">Show all products</button>
+      </div>
+      <div class="load-more-wrap"><button class="outline-button" id="loadMoreButton">Load more products <span>↓</span></button></div>
+    </section>
+
+    <section class="newsletter page-width">
+      <div><p class="eyebrow">A LITTLE NOTE FROM US</p><h2>Good things, straight to your inbox.</h2><p>Join our list for new arrivals and store updates.</p></div>
+      <form id="newsletterForm" class="newsletter-form"><label class="visually-hidden" for="newsletterEmail">Email address</label><input id="newsletterEmail" type="email" placeholder="Your email address" required /><button type="submit">Subscribe <span>→</span></button></form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main page-width">
+      <div class="footer-brand-block">
+        <a class="brand footer-brand" href="#top"><span class="brand-mark">LP</span><span class="brand-copy"><strong>LASANI <span>PLAZA</span></strong><small>ONLINE SHOPPING</small></span></a>
+        <p>One store, every category. Useful finds for everyday life, gathered under one roof.</p>
+      </div>
+      <div class="footer-column"><h3>Explore</h3><a href="#top">Home</a><a href="#products">Shop all</a><a href="#categories">Categories</a><a href="#products">New arrivals</a></div>
+      <div class="footer-column"><h3>Customer care</h3><button data-open="support">Contact support</button><a href="#policies">Shipping information</a><a href="#policies">Returns & exchanges</a><a href="#policies">FAQs</a></div>
+      <div class="footer-column" id="policies"><h3>Information</h3><a href="#policies">About us</a><a href="#policies">Privacy policy</a><a href="#policies">Terms & conditions</a><p class="policy-note">Store policies and contact details can be added before launch.</p></div>
+    </div>
+    <div class="footer-bottom"><div class="page-width"><span>© <span id="currentYear"></span> Lasani Plaza Online. All rights reserved.</span><span>Made for everyday shopping in Pakistan.</span></div></div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <button class="bottom-nav-item active" data-nav="home"><span id="homeNavIcon"></span><small>Home</small></button>
+    <button class="bottom-nav-item" data-nav="shop"><span id="shopNavIcon"></span><small>Shop</small></button>
+    <button class="bottom-nav-item" data-nav="favourites"><span id="favouriteNavIcon"></span><small>Favourites</small><b id="favouriteCount" class="nav-count">0</b></button>
+    <button class="bottom-nav-item" data-nav="support"><span id="supportNavIcon2"></span><small>Support</small></button>
+    <button class="bottom-nav-item" data-nav="profile"><span id="profileNavIcon"></span><small>Profile</small></button>
+  </nav>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="side-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your cart <span id="drawerCartCount">(0)</span></h2></div><button class="close-button" data-close aria-label="Close cart">×</button></div>
+    <div class="drawer-content" id="cartItems"></div>
+    <div class="drawer-footer"><div class="subtotal-row"><span>Subtotal</span><strong id="cartSubtotal">Rs 0</strong></div><p>Delivery charges will be calculated when your order is confirmed.</p><button class="primary-button full-button" id="checkoutButton">Continue to checkout <span>→</span></button><small class="demo-note">Demo store: checkout and payment are not connected yet.</small></div>
+  </aside>
+
+  <aside class="side-drawer menu-drawer" id="menuDrawer" aria-label="Website menu" aria-hidden="true">
+    <div class="drawer-header"><div class="menu-brand"><span class="brand-mark">LP</span><div><strong>LASANI PLAZA</strong><small>ONLINE SHOPPING</small></div></div><button class="close-button" data-close aria-label="Close menu">×</button></div>
+    <div class="menu-content"><p class="eyebrow">BROWSE THE STORE</p><button data-category="All">All products <span>→</span></button><button data-category="Beauty">Beauty <span>→</span></button><button data-category="Fashion">Fashion <span>→</span></button><button data-category="Jewellery">Jewellery <span>→</span></button><button data-category="Kitchen">Kitchen <span>→</span></button><button data-category="Home">Home <span>→</span></button><button data-category="Toys">Toys <span>→</span></button><button data-category="Footwear">Footwear <span>→</span></button><div class="menu-bottom"><button data-open="support">Customer support</button><button data-open="login">Login / Sign up</button></div></div>
+  </aside>
+
+  <div class="modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle" hidden>
+    <div class="modal-card"><button class="close-button modal-close" data-close aria-label="Close login">×</button><span class="modal-symbol" id="modalLoginIcon"></span><p class="eyebrow">WELCOME TO LASANI PLAZA</p><h2 id="loginTitle">Login or create an account</h2><p class="modal-description">Enter your phone number or email to get started. Account verification will be connected before launch.</p><form id="loginForm"><label for="loginContact">Phone number or email</label><input id="loginContact" type="text" placeholder="03XX XXXXXXX or name@email.com" required /><button type="submit" class="primary-button full-button">Continue <span>→</span></button></form><small class="demo-note">Preview only — no account is created or information sent.</small></div>
+  </div>
+
+  <div class="modal" id="supportModal" role="dialog" aria-modal="true" aria-labelledby="supportTitle" hidden>
+    <div class="modal-card support-card"><button class="close-button modal-close" data-close aria-label="Close support">×</button><span class="modal-symbol" id="modalSupportIcon"></span><p class="eyebrow">WE'RE HERE TO HELP</p><h2 id="supportTitle">Customer support</h2><p class="modal-description">Need help with an order or a product? Add your official WhatsApp number and support email in the site settings before launch.</p><div class="support-detail"><strong>WhatsApp</strong><span>Not connected yet</span></div><div class="support-detail"><strong>Email</strong><span>Support email not added yet</span></div><a class="primary-button full-button" id="supportWhatsApp" href="#" target="_blank" rel="noopener" hidden>Chat on WhatsApp <span>→</span></a><button class="outline-button full-button" data-close>Close</button></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/script.js" defer></script>
+</body>
+</html>
